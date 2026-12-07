@@ -1,0 +1,25 @@
+[package]
+name = "nutser-renamer"
+version = "1.0.0"
+edition = "2021"
+description = "Nutser Renamer - mass search & replace in text files"
+license = "Noncommercial License"
+
+[[bin]]
+name = "nutser-renamer"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.28"
+rfd = "0.14"
+arboard = "3"
+walkdir = "2"
+encoding_rs = "0.8"
+chardetng = "0.1"
+raw-window-handle = "0.6"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
