@@ -5,7 +5,7 @@
 
 ![Rust](https://img.shields.io/badge/Rust-1.75%2B-orange)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6)
-![License](https://github.com/falls1r/Nuster-Renamer/blob/main/LICENSE)
+![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-red)
 
 ## Возможности
 
